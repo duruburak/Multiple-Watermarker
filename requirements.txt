@@ -1,4 +1,4 @@
-Pillow==9.5.0
+Pillow==13.0.0
 tkinter==8.6
 customtkinter==5.1.2
 darkdetect==0.7.1
